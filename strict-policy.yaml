@@ -1,0 +1,12 @@
+defaultAction: DENY
+tools:
+  query_db: INSPECT
+  read_file: DENY
+  send_email: DENY
+allowedRoots:
+  - fixtures
+sql:
+  maxRows: 2
+rateLimit:
+  capacity: 20
+  refillPerSecond: 10
