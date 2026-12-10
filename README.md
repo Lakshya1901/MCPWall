@@ -102,6 +102,8 @@ Trace frames contain **original input arguments**, which can include secrets. Ne
 
 ## Verification and latency
 
+The Maven suite contains **74 JUnit 5 test cases**, counting each parameterized case separately. It covers tool policy, SQL and path guards, secret redaction, protocol handling, transports, and audit replay.
+
 ```sh
 mvn clean test
 mvn package
